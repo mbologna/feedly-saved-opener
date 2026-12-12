@@ -21,7 +21,7 @@ concurrency:
 
 jobs:
   ci:
-    uses: mbologna/.github/.github/workflows/node-ci.yml@fa4608cbce429be870ae018fd43c70fcee44d110 # main
+    uses: mbologna/.github/.github/workflows/node-ci.yml@dd489ac73de33665b5e9ba56e8310705099e5e5c # main
     with:
       node_version: "26"
       build_command: bash build-extension.sh
@@ -36,7 +36,7 @@ jobs:
     permissions:
       contents: write
       actions: write
-    uses: mbologna/.github/.github/workflows/auto-release.yml@fa4608cbce429be870ae018fd43c70fcee44d110 # main
+    uses: mbologna/.github/.github/workflows/auto-release.yml@dd489ac73de33665b5e9ba56e8310705099e5e5c # main
     with:
       strategy: conventional
     secrets: inherit
@@ -53,7 +53,7 @@ jobs:
         with:
           fetch-depth: 0
 
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           node-version: "26"
 
